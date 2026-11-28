@@ -1,10 +1,10 @@
 {
   "from": "2026-07-07",
   "to": "2026-11-28",
-  "sessions": 367,
-  "active_days": 100,
-  "requests": 2158,
-  "actions": 39042,
+  "sessions": 369,
+  "active_days": 101,
+  "requests": 2168,
+  "actions": 39047,
   "daily": [
     {
       "date": "2026-07-07",
@@ -584,13 +584,13 @@
     },
     {
       "date": "2026-11-28",
-      "actions": 48
+      "actions": 53
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 17186,
+      "actions": 17187,
       "share": 0.4402
     },
     {
@@ -605,8 +605,8 @@
     },
     {
       "name": "Browser",
-      "actions": 3828,
-      "share": 0.098
+      "actions": 3829,
+      "share": 0.0981
     },
     {
       "name": "Figma",
@@ -615,7 +615,7 @@
     },
     {
       "name": "Agents",
-      "actions": 541,
+      "actions": 542,
       "share": 0.0139
     },
     {
