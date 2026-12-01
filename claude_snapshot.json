@@ -1,10 +1,10 @@
 {
   "from": "2026-07-07",
-  "to": "2026-11-30",
+  "to": "2026-12-01",
   "sessions": 381,
-  "active_days": 102,
-  "requests": 2241,
-  "actions": 40540,
+  "active_days": 103,
+  "requests": 2250,
+  "actions": 40571,
   "daily": [
     {
       "date": "2026-07-07",
@@ -592,44 +592,48 @@
     },
     {
       "date": "2026-11-30",
-      "actions": 1493
+      "actions": 1508
+    },
+    {
+      "date": "2026-12-01",
+      "actions": 16
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 17765,
-      "share": 0.4382
+      "actions": 17771,
+      "share": 0.438
     },
     {
       "name": "Code and files",
       "actions": 5802,
-      "share": 0.1431
+      "share": 0.143
     },
     {
       "name": "Other connectors",
-      "actions": 5584,
-      "share": 0.1377
+      "actions": 5589,
+      "share": 0.1378
     },
     {
       "name": "Browser",
       "actions": 4040,
-      "share": 0.0997
+      "share": 0.0996
     },
     {
       "name": "Figma",
       "actions": 2420,
-      "share": 0.0597
+      "share": 0.0596
     },
     {
       "name": "Agents",
-      "actions": 580,
-      "share": 0.0143
+      "actions": 590,
+      "share": 0.0145
     },
     {
-      "name": "Shopify",
-      "actions": 498,
-      "share": 0.0123
+      "name": "Claude Docs",
+      "actions": 504,
+      "share": 0.0124
     }
   ]
 }
