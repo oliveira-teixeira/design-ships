@@ -1,10 +1,10 @@
 {
   "from": "2026-07-07",
   "to": "2026-12-03",
-  "sessions": 397,
+  "sessions": 404,
   "active_days": 105,
-  "requests": 2325,
-  "actions": 41718,
+  "requests": 2379,
+  "actions": 42314,
   "daily": [
     {
       "date": "2026-07-07",
@@ -600,48 +600,48 @@
     },
     {
       "date": "2026-12-02",
-      "actions": 762
+      "actions": 785
     },
     {
       "date": "2026-12-03",
-      "actions": 45
+      "actions": 618
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 18040,
-      "share": 0.4324
+      "actions": 18210,
+      "share": 0.4304
     },
     {
       "name": "Other connectors",
-      "actions": 5918,
-      "share": 0.1419
+      "actions": 6131,
+      "share": 0.1449
     },
     {
       "name": "Code and files",
-      "actions": 5811,
-      "share": 0.1393
+      "actions": 5827,
+      "share": 0.1377
     },
     {
       "name": "Browser",
-      "actions": 4428,
-      "share": 0.1061
+      "actions": 4541,
+      "share": 0.1073
     },
     {
       "name": "Figma",
-      "actions": 2424,
-      "share": 0.0581
+      "actions": 2443,
+      "share": 0.0577
     },
     {
       "name": "Agents",
-      "actions": 630,
-      "share": 0.0151
+      "actions": 650,
+      "share": 0.0154
     },
     {
       "name": "Claude Docs",
       "actions": 527,
-      "share": 0.0126
+      "share": 0.0125
     }
   ]
 }
