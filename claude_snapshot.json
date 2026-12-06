@@ -1,10 +1,10 @@
 {
   "from": "2026-07-07",
-  "to": "2026-12-05",
-  "sessions": 412,
-  "active_days": 106,
-  "requests": 2413,
-  "actions": 42759,
+  "to": "2026-12-06",
+  "sessions": 413,
+  "active_days": 107,
+  "requests": 2418,
+  "actions": 42795,
   "daily": [
     {
       "date": "2026-07-07",
@@ -612,24 +612,28 @@
     },
     {
       "date": "2026-12-05",
+      "actions": 36
+    },
+    {
+      "date": "2026-12-06",
       "actions": 0
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 18379,
-      "share": 0.4298
+      "actions": 18400,
+      "share": 0.43
     },
     {
       "name": "Other connectors",
-      "actions": 6343,
-      "share": 0.1483
+      "actions": 6351,
+      "share": 0.1484
     },
     {
       "name": "Code and files",
-      "actions": 5841,
-      "share": 0.1366
+      "actions": 5848,
+      "share": 0.1367
     },
     {
       "name": "Browser",
