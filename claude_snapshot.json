@@ -4,7 +4,7 @@
   "sessions": 443,
   "active_days": 112,
   "requests": 2818,
-  "actions": 47559,
+  "actions": 47581,
   "daily": [
     {
       "date": "2026-07-07",
@@ -644,19 +644,19 @@
     },
     {
       "date": "2026-12-13",
-      "actions": 0
+      "actions": 22
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 20456,
+      "actions": 20464,
       "share": 0.4301
     },
     {
       "name": "Other connectors",
-      "actions": 7676,
-      "share": 0.1614
+      "actions": 7687,
+      "share": 0.1616
     },
     {
       "name": "Code and files",
@@ -671,7 +671,7 @@
     {
       "name": "Figma",
       "actions": 2476,
-      "share": 0.0521
+      "share": 0.052
     },
     {
       "name": "Agents",
