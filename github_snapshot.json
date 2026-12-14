@@ -1,19 +1,15 @@
 {
   "login": "oliveira-teixeira",
   "url": "https://github.com/oliveira-teixeira",
-  "from": "2025-12-15",
-  "to": "2026-12-13",
-  "commits": 951,
+  "from": "2025-12-22",
+  "to": "2026-12-14",
+  "commits": 952,
   "pull_requests": 141,
   "pull_requests_merged": 125,
   "repositories": 55,
   "private_repositories": 26,
   "active_weeks": 23,
   "weeks": [
-    {
-      "start": "2025-12-15",
-      "commits": 0
-    },
     {
       "start": "2025-12-22",
       "commits": 0
@@ -216,7 +212,11 @@
     },
     {
       "start": "2026-12-07",
-      "commits": 79
+      "commits": 80
+    },
+    {
+      "start": "2026-12-14",
+      "commits": 0
     }
   ],
   "public_repo": {
