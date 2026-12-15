@@ -3,9 +3,9 @@
   "url": "https://github.com/oliveira-teixeira",
   "from": "2025-12-22",
   "to": "2026-12-15",
-  "commits": 989,
-  "pull_requests": 144,
-  "pull_requests_merged": 128,
+  "commits": 1030,
+  "pull_requests": 157,
+  "pull_requests_merged": 142,
   "repositories": 55,
   "private_repositories": 26,
   "active_weeks": 24,
@@ -216,7 +216,7 @@
     },
     {
       "start": "2026-12-14",
-      "commits": 33
+      "commits": 74
     }
   ],
   "public_repo": {
