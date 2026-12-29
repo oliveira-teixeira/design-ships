@@ -1,10 +1,10 @@
 {
   "from": "2026-07-07",
   "to": "2026-12-29",
-  "sessions": 463,
-  "active_days": 119,
-  "requests": 2900,
-  "actions": 50561,
+  "sessions": 467,
+  "active_days": 120,
+  "requests": 2924,
+  "actions": 51144,
   "daily": [
     {
       "date": "2026-07-07",
@@ -708,44 +708,44 @@
     },
     {
       "date": "2026-12-29",
-      "actions": 0
+      "actions": 583
     }
   ],
   "tools": [
     {
       "name": "Terminal",
-      "actions": 21198,
-      "share": 0.4193
+      "actions": 21375,
+      "share": 0.4179
     },
     {
       "name": "Other connectors",
-      "actions": 9163,
-      "share": 0.1812
+      "actions": 9441,
+      "share": 0.1846
     },
     {
       "name": "Code and files",
-      "actions": 6179,
-      "share": 0.1222
+      "actions": 6199,
+      "share": 0.1212
     },
     {
       "name": "Browser",
-      "actions": 5334,
-      "share": 0.1055
+      "actions": 5346,
+      "share": 0.1045
     },
     {
       "name": "Figma",
-      "actions": 2763,
-      "share": 0.0546
+      "actions": 2812,
+      "share": 0.055
     },
     {
       "name": "Agents",
-      "actions": 869,
-      "share": 0.0172
+      "actions": 870,
+      "share": 0.017
     },
     {
       "name": "Shopify",
-      "actions": 531,
-      "share": 0.0105
+      "actions": 532,
+      "share": 0.0104
     }
   ]
 }
